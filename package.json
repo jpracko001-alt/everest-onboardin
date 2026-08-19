@@ -1,0 +1,17 @@
+{
+  "name": "everest-agent-onboarding",
+  "version": "1.0.0",
+  "description": "Agent onboarding platform for Everest — agent document upload portal + admin review dashboard. Zero external dependencies: runs on Node.js built-ins only.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "create-admin": "node scripts/create-admin.js"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {}
+}
